@@ -15,33 +15,48 @@ I build things that turn raw operational data into actionable insights.
 `Power BI` `Tableau` `Matplotlib`
 
 **ML & Forecasting**
-`Prophet` `ARIMA` `NLP` `scikit-learn`
+`Prophet` `ARIMA` `NLP` `scikit-learn` `XGBoost`
+
+**Apps**
+`React Native` `Expo` `TypeScript` `Node.js` `SQLite`
 
 **IT & Systems**
 `ServiceNow` `Active Directory` `Microsoft 365` `Linux` `CrowdStrike`
 
 **Other**
-`REST APIs` `Git` `ServiceNow APIs`
+`REST APIs` `Git` `GitHub Actions` `ServiceNow APIs`
 
 ---
 
 ## 📂 Featured Projects
 
-| Project | Description | Stack |
+| Project | What it shows | Stack |
 |---|---|---|
-| [ServiceNow Incident Intelligence System](https://github.com/Avi0790/servicenow-incident-intelligence) | NLP-powered automation that summarizes daily IT incidents and generates operational dashboards | Python, ServiceNow API, NLP |
-| [IT Ticket Forecasting Model](https://github.com/Avi0790/it-ticket-forecasting) | Time-series forecasting of IT incident volume using Prophet and ARIMA | Python, Prophet, ARIMA, Pandas |
-| [ML Analytics API Backend](https://github.com/Avi0790/ml-analytics-backend) | REST API backend exposing forecasting and NLP model outputs for frontend integration | Python, REST APIs, JSON |
+| [Checkout A/B Test Analysis](https://github.com/Avi0790/checkout-ab-test-analysis) · [Tableau dashboard](https://public.tableau.com/app/profile/avinaya.khadka/viz/CheckoutABTestDashboard/CheckoutABTestDashboard) | Funnel and A/B test on 120K sessions: +1.09 pt conversion lift (p < 0.001), order-value guardrail, mobile latency analysis | Python, SQL, SciPy, Tableau |
+| [SaaS Churn & Retention Cohorts](https://github.com/Avi0790/saas-churn-cohort-analysis) | Cohort retention, MRR churn and LTV:CAC; customers who skip the core feature by Day 14 churn 2.4x as often | SQL, Python, Power BI |
+| [Supply Chain Demand Forecasting](https://github.com/Avi0790/supply-chain-demand-forecasting) | Prophet vs moving-average backtest on 2,500 SKUs, plus a check on 1M real retail transactions | Python, Prophet, SQL, Excel |
+| [Premier League Match Prediction](https://github.com/Avi0790/epl-match-prediction) | Win/draw/loss probabilities from 12 seasons of results, tested against bookmakers' closing odds | Python, scikit-learn, XGBoost, SQLite |
+| [Daymark Campus Planner](https://github.com/Avi0790/daymark-campus-planner) · [live demo](https://avi0790.github.io/daymark-campus-planner/) | Cross-platform app for tasks with due dates and study room booking, with a REST API and offline mode | React Native, Expo, TypeScript, Node.js |
+
+---
+
+## 🏭 Internship Work at U.S. Steel
+
+Built during my internship; the code belongs to U.S. Steel and is not public.
+
+- **ServiceNow incident summaries:** Python and NLP automation that summarizes daily IT incidents and feeds operational dashboards
+- **IT ticket forecasting:** Prophet and ARIMA models forecasting incident volume from 12+ months of ticket data
+- **ML analytics API:** REST backend serving the forecasting and NLP outputs to a frontend
 
 ---
 
 ## 📈 Experience Highlights
 
-- **U.S. Steel** — AI/ML & IT Analytics Intern (May–Dec 2025)
+- **U.S. Steel** · AI/ML & IT Analytics Intern (May–Dec 2025)
   - Automated daily incident reporting with Python + ServiceNow APIs
   - Built ticket volume forecasting models (Prophet, ARIMA) on 12+ months of data
-- **Arkansas State University** — Teaching Assistant, Mathematics & Statistics
-- **Arkansas State University** — Computer Lab Assistant, IT Department
+- **Arkansas State University** · Teaching Assistant, Mathematics & Statistics
+- **Arkansas State University** · Computer Lab Assistant, IT Department
 
 ---
 
