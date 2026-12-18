@@ -18,10 +18,10 @@ I build things that turn raw operational data into actionable insights.
 `Prophet` `ARIMA` `NLP` `scikit-learn` `XGBoost`
 
 **Apps**
-`React Native` `Expo` `TypeScript` `Node.js` `SQLite`
+`Django` `React Native` `Expo` `TypeScript` `Node.js` `SQLite`
 
 **IT & Systems**
-`ServiceNow` `Active Directory` `Microsoft 365` `Linux` `CrowdStrike`
+`ServiceNow` `Salesforce` `Active Directory` `PowerShell` `Microsoft 365` `Linux` `CrowdStrike`
 
 **Other**
 `REST APIs` `Git` `GitHub Actions` `ServiceNow APIs`
@@ -32,11 +32,14 @@ I build things that turn raw operational data into actionable insights.
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [Checkout A/B Test Analysis](https://github.com/Avi0790/checkout-ab-test-analysis) · [Tableau dashboard](https://public.tableau.com/app/profile/avinaya.khadka/viz/CheckoutABTestDashboard/CheckoutABTestDashboard) | Funnel and A/B test on 120K sessions: +1.09 pt conversion lift (p < 0.001), order-value guardrail, mobile latency analysis | Python, SQL, SciPy, Tableau |
-| [SaaS Churn & Retention Cohorts](https://github.com/Avi0790/saas-churn-cohort-analysis) | Cohort retention, MRR churn and LTV:CAC; customers who skip the core feature by Day 14 churn 2.4x as often | SQL, Python, Power BI |
-| [Supply Chain Demand Forecasting](https://github.com/Avi0790/supply-chain-demand-forecasting) | Prophet vs moving-average backtest on 2,500 SKUs, plus a check on 1M real retail transactions | Python, Prophet, SQL, Excel |
+| [Checkout A/B Test Analysis](https://github.com/Avi0790/checkout-ab-test-analysis) · [Tableau dashboard](https://public.tableau.com/app/profile/avinaya.khadka/viz/CheckoutABTestDashboard/CheckoutABTestDashboard) | Funnel and A/B test on 120K simulated sessions: +1.09 pt conversion lift (p < 0.001), order-value guardrail, and a check that the lift holds across devices | Python, SQL, SciPy, Tableau |
+| [SaaS Churn & Retention Cohorts](https://github.com/Avi0790/saas-churn-cohort-analysis) | Cohort retention, MRR churn and LTV:CAC; customers who skip the core feature by Day 14 churn 2.4x as often, and 2.3x after adjusting for plan and channel (simulated data) | SQL, Python, Power BI |
+| [Supply Chain Demand Forecasting](https://github.com/Avi0790/supply-chain-demand-forecasting) | Prophet vs moving-average backtest on 2,500 simulated SKUs, safety stock tuned to its service target, and a check on 1M real retail transactions | Python, Prophet, SQL, Excel |
 | [Premier League Match Prediction](https://github.com/Avi0790/epl-match-prediction) | Win/draw/loss probabilities from 12 seasons of results, tested against bookmakers' closing odds | Python, scikit-learn, XGBoost, SQLite |
 | [Daymark Campus Planner](https://github.com/Avi0790/daymark-campus-planner) · [live demo](https://avi0790.github.io/daymark-campus-planner/) | Cross-platform app for tasks with due dates and study room booking, with a REST API and offline mode | React Native, Expo, TypeScript, Node.js |
+| [Enrollment CRM](https://github.com/Avi0790/enrollment-crm) | Admissions system: Salesforce app, student portal, data migration with duplicate matching, Power BI reports (made-up records) | Salesforce (Apex), Python, SQL, Power BI |
+| [Soul Trend](https://github.com/Avi0790/soul-trend) | Online store for Nepal with stock per size and server-verified Khalti and eSewa payments | Python, Django |
+| [Active Directory Lab](https://github.com/Avi0790/ad-home-lab) | Scripted Windows domain on Azure: Group Policy, user onboarding and offboarding, tested PowerShell | PowerShell, Azure Bicep, Pester |
 
 ---
 
